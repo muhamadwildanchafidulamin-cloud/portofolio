@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Wildan Chafidul Amin | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Wildan<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#sertifikat">Sertifikat</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <ul class="mobile-menu" id="mobileMenu">
+            <li><a href="#home"        onclick="closeMobile()">Home</a></li>
+            <li><a href="#about"       onclick="closeMobile()">About</a></li>
+            <li><a href="#skills"      onclick="closeMobile()">Skills</a></li>
+            <li><a href="#sertifikat"  onclick="closeMobile()">Sertifikat</a></li>
+            <li><a href="#contact"     onclick="closeMobile()">Contact</a></li>
+        </ul>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+        <div class="hero-inner">
+
+            <!-- Text -->
+            <div class="hero-text">
+                <div class="hero-eyebrow">
+                    <span class="dot"></span>
+                    Available for work
+                </div>
+                <h1>
+                    Halo, I'm
+                    <span class="name">Muhammad Wildan<br>Chafidul Amin</span>
+                </h1>
+                <p class="role">Network & Web Enthusiast · SMK Wikrama Bogor</p>
+                <p class="hero-desc">
+                    Siswa jurusan Teknik Jaringan Komputer dan Telekomunikasi
+                    yang passionate di bidang networking, administrasi server,
+                    dan pengembangan website modern.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Hubungi Saya</a>
+                    <a href="#about"   class="btn-ghost">Tentang Saya</a>
+                    <a href="assets/cv/CV MUHAMMAD WILDAN CHAFIDUL AMIN.pdf" download class="btn-cv">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="mailto:wildanchafid597@gmail.com" class="social-pill">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="https://instagram.com/wildan59" target="_blank" class="social-pill">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="tel:083818355558" class="social-pill">
+                        <i class="fas fa-phone"></i> Phone
+                    </a>
+                </div>
+            </div>
+
+            <!-- Photo -->
+            <div class="hero-photo">
+                <div class="photo-wrap">
+                    <div class="photo-ring"></div>
+                    <div class="photo-ring photo-ring-2"></div>
+                    <div class="photo-img-box">
+                        <img src="assets/foto/12410478 0088587670 Muhamad Wildan Chafidul Amin.jpg" alt="Muhammad Wildan Chafidul Amin"
+                            onerror="this.src='https://placehold.co/420x420/111420/818cf8?text=Wildan'">
+                    </div>
+                    <div class="photo-badge">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>TJKT</strong>
+                            <span>SMK Wikrama Bogor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="fade-in">
+        <div class="sec-head">
+            <p class="sec-label">About Me</p>
+            <h2 class="sec-title">Siapa <span>Saya?</span></h2>
+            <p class="sec-sub">Sedikit perkenalan tentang latar belakang dan minat saya.</p>
+        </div>
+
+        <div class="about-wrap">
+            <div class="about-img-col">
+                <div class="about-img-box">
+                    <img src="assets/foto/12410478 0088587670 Muhamad Wildan Chafidul Amin.jpg" alt="Muhammad Wildan Chafidul Amin"
+                        onerror="this.src='https://placehold.co/400x480/111420/818cf8?text=Wildan'">
+                    <div class="about-img-overlay"></div>
+                </div>
+                <div class="about-tag">
+                    <i class="fas fa-graduation-cap"></i>
+                    SMK Wikrama Bogor — TJKT
+                </div>
+            </div>
+
+            <div class="about-text-col">
+                <h3>Hello, I'm <span>Wildan</span></h3>
+                <p>
+                    Saya adalah siswa SMK Wikrama Bogor jurusan Teknik Jaringan Komputer
+                    dan Telekomunikasi yang memiliki minat besar pada dunia jaringan
+                    komputer, server, dan teknologi informasi.
+                </p>
+                <p>
+                    Saya senang mempelajari konfigurasi jaringan, administrasi server,
+                    keamanan jaringan, serta pengembangan website modern. Saya terus
+                    mengembangkan kemampuan teknis untuk menghadapi kebutuhan industri
+                    digital saat ini.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <span class="num">4+</span>
+                        <span class="lbl">Skills</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="num">3+</span>
+                        <span class="lbl">Projects</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="num">TJKT</span>
+                        <span class="lbl">Jurusan</span>
+                    </div>
+                </div>
+
+                <a href="assets/cv/CV MUHAMMAD WILDAN CHAFIDUL AMIN.pdf" download class="btn-cv-about">
+                    <i class="fas fa-file-arrow-down"></i>
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="fade-in">
+        <div class="sec-head">
+            <p class="sec-label">What I Know</p>
+            <h2 class="sec-title">Skills <span>&</span> Expertise</h2>
+            <p class="sec-sub">Kemampuan teknis yang saya pelajari dan kembangkan.</p>
+        </div>
+        <div class="skills-wrap">
+            <div class="skill-card">
+                <div class="skill-top">
+                    <div class="skill-ic"><i class="fas fa-network-wired"></i></div>
+                    <h3>Networking</h3>
+                </div>
+                <p>Konfigurasi IP Address, Routing, Switching, VLAN, dan Troubleshooting Jaringan.</p>
+                <div class="bar-track"><div class="bar-fill" data-width="85%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-top">
+                    <div class="skill-ic"><i class="fas fa-server"></i></div>
+                    <h3>Cisco</h3>
+                </div>
+                <p>Konfigurasi perangkat Cisco, Router, Switch, dan simulasi Packet Tracer.</p>
+                <div class="bar-track"><div class="bar-fill" data-width="80%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-top">
+                    <div class="skill-ic"><i class="fas fa-database"></i></div>
+                    <h3>Linux Server</h3>
+                </div>
+                <p>Administrasi Linux Server, Debian, Web Server, DNS, DHCP, dan Monitoring.</p>
+                <div class="bar-track"><div class="bar-fill" data-width="75%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-top">
+                    <div class="skill-ic"><i class="fas fa-code"></i></div>
+                    <h3>Web Development</h3>
+                </div>
+                <p>HTML, CSS, JavaScript serta pembuatan website modern dan responsif.</p>
+                <div class="bar-track"><div class="bar-fill" data-width="70%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERTIFIKAT ===== -->
+    <section id="sertifikat" class="fade-in">
+        <div class="sec-head">
+            <p class="sec-label">Achievement</p>
+            <h2 class="sec-title">Sertifikat <span>Saya</span></h2>
+            <p class="sec-sub">Sertifikat dan pencapaian yang telah saya raih.</p>
+        </div>
+
+        <div class="cert-grid">
+
+            <div class="cert-card" onclick="openLightbox('assets/foto/png sertifikat.png')">
+                <div class="cert-img-wrap">
+                    <img src="assets/foto/png sertifikat.png" alt="Sertifikat Wildan">
+                    <div class="cert-overlay">
+                        <i class="fas fa-expand-alt"></i>
+                        <span>Lihat Detail</span>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <i class="fas fa-certificate"></i>
+                    <span>Sertifikat Kompetensi</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">
+            <i class="fas fa-times"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Sertifikat">
+    </div>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="fade-in">
+        <div class="sec-head">
+            <p class="sec-label">Get In Touch</p>
+            <h2 class="sec-title">Hubungi <span>Saya</span></h2>
+            <p class="sec-sub">Silakan hubungi saya melalui salah satu kontak di bawah.</p>
+        </div>
+        <div class="contact-wrap">
+            <a href="mailto:wildanchafid597@gmail.com" class="contact-card">
+                <div class="c-icon"><i class="fas fa-envelope"></i></div>
+                <div class="c-info">
+                    <span class="c-label">Email</span>
+                    <span class="c-value">wildanchafid597@gmail.com</span>
+                </div>
+            </a>
+            <a href="tel:083818355558" class="contact-card">
+                <div class="c-icon"><i class="fas fa-phone"></i></div>
+                <div class="c-info">
+                    <span class="c-label">Phone / WA</span>
+                    <span class="c-value">083818355558</span>
+                </div>
+            </a>
+            <a href="https://instagram.com/wildan59" target="_blank" class="contact-card">
+                <div class="c-icon"><i class="fab fa-instagram"></i></div>
+                <div class="c-info">
+                    <span class="c-label">Instagram</span>
+                    <span class="c-value">@wildan59</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p class="footer-logo">Wildan<span>.</span></p>
+        <p>© 2026 Muhammad Wildan Chafidul Amin. All Rights Reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
